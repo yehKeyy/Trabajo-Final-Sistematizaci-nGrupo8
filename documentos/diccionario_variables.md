@@ -9,7 +9,7 @@ Este documento describe las variables de la base de datos de casos de dengue en 
 | provincia | Provincia donde se notificó el caso. | Categórico |
 | distrito | Distrito donde se notificó el caso. | Categórico |
 | enfermedad | Clasificación o descripción del dengue. | Categórico |
-| ano | Año de notificación. | Entero |
+| año | Año de notificación. | Entero |
 | semana | Semana epidemiológica del registro. | Entero |
 | diagnostic | Código de diagnóstico CIE-10. | Categórico |
 | tipo_dx | Tipo de diagnóstico registrado (C o P). | Categórico |
