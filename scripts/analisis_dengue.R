@@ -36,17 +36,6 @@ dim(dengue)
 # Revisar nombres de las columnas
 names(dengue)
 
-archivo <- file.choose()
-dengue <- read_csv(archivo)
-
-# Revisar las primeras filas
-head(dengue)
-
-# Revisar las dimensiones
-dim(dengue)
-
-# Revisar los nombres de las variables
-names(dengue)
 
 # Resumen estadístico
 summary(dengue)
