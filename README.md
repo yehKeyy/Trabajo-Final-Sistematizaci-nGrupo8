@@ -26,6 +26,9 @@ Sistematizar los procedimientos de análisis estadístico para facilitar la inte
 5. Visualización de resultados.
 6. Interpretación y conclusiones.
 
+## Integrantes
+- Hilario Pino Angely Traci
+
 ## Estado del proyecto
 
 En desarrollo.
