@@ -5,6 +5,11 @@
 
 Repositorio destinado a la documentación del proceso de análisis de datos mediante métodos estadísticos, utilizando documentos reproducibles.
 
+## Integrantes del Grupo 8
+- Ochoa Quispe, Fatira Khristal
+- Hilario Pino, Angely Traci
+- Sanchez Ramirez, Kevin Luis
+
 ## Objetivo general
 
 Sistematizar los procedimientos de análisis estadístico para facilitar la interpretación, organización y reproducción de los resultados.
@@ -25,9 +30,6 @@ Sistematizar los procedimientos de análisis estadístico para facilitar la inte
 4. Análisis estadístico inferencial.
 5. Visualización de resultados.
 6. Interpretación y conclusiones.
-
-## Integrantes
-- Hilario Pino Angely Traci
 
 ## Estado del proyecto
 
